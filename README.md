@@ -1,4 +1,4 @@
-# synent-task-3-Exploratory-Data-Analysis-EDA Radha
+# synent-task-3-Exploratory-Data-Analysis-EDA-Radha
 Task 3: Exploratory Data Analysis (Netflix Dataset)
 
 Problem Statement
